@@ -11,8 +11,7 @@
       "Bash(gh pr view *)",
       "Bash(gh pr list *)",
       "Bash(gh pr diff *)",
-      "Bash(gh run *)",
-      "Bash(gh project item-list *)"
+      "Bash(gh run *)"
     ],
     "ask": [
       "Bash(gh repo edit *)",
@@ -40,6 +39,19 @@
     ]
   },
   "worktree": {
-    "symlinkDirectories": ["outputs"]
+    "symlinkDirectories": [
+      "outputs"
+    ]
+  },
+  "extraKnownMarketplaces": {
+    "eoin-james-portfolio": {
+      "source": {
+        "source": "github",
+        "repo": "eoin-james-portfolio/.github"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "portfolio-kit@eoin-james-portfolio": true
   }
 }
